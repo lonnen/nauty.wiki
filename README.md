@@ -13,6 +13,10 @@ Within a week of an update announcement on the the mailing list this repository 
 
 Prior to Oct 2019 the `default` branch was `master` and roughly tracked the 2.6 branch. In Oct 2019 some changes from a 2.7 release candidate were backported, effectively diverging the history and necessitating multiple branches. Since there's no public source control, this is a best effort attempt to manage the history of the project. The `master` branch has been left to avoid breaking existing forks but is no longer the default.
 
+### LICENSE
+
+All files in this archive are licensed under Apache 2.0. Versions 2.6r3 and earlier used a different license. Check the official website if you need early versions.
+
 #### Below is taken from the homepage with formatting changes for markdown
 
 ***
