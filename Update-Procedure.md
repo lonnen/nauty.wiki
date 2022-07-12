@@ -12,7 +12,7 @@ $ tar xvzf {nautyVVrRR.tar.gz}
 $ cd ~/repos/nauty || exit
 $ git checkout {nautyVV} || git checkout -b {nautyVV}
 $ rm -rf *
-$ cp -r ~/{nautyVVrRR.tar.gz} .
+$ cp -r ~/{nautyVVrRR}/ .
 $ git add -A .
 $ git commit
 
