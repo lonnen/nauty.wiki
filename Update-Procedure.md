@@ -11,7 +11,7 @@ $ wget <:url-of-latest>
 $ tar xvzf {nautyVVrRR.tar.gz}
 $ cd ~/repos/nauty || exit
 $ git checkout {nautyVV} || git checkout -b {nautyVV}
-$ rm -rf *
+$ ls | xargs rm -rf
 $ cp -r ~/{nautyVVrRR}/ .
 $ git add -A .
 $ git commit
